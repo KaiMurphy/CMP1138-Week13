@@ -1,0 +1,6 @@
+namespace hello.txt;
+
+public class Class1
+{
+    
+}
